@@ -1,6 +1,6 @@
 # 🌐 闪连VPN - 专线VPN
 
-> **更新月日：1127**
+> **更新月日：1205**
 
 **[👉 点击此处：前往闪连VPN 官方注册地址](https://lightxtremevpn.com/cn/download?inviteCode=16212684)**
 
